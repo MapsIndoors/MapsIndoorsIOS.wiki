@@ -4,7 +4,7 @@
 
     post_install do |pi|
       remove_static_framework_duplicate_linkage({
-                                                'MapsIndoors' => ['GoogleMaps', 'MQTTClient', 'SSZipArchive']
+                                                'MapsIndoors' => ['GoogleMaps', 'JSONModel', 'MQTTClient', 'SSZipArchive']
                                                 })
     end
 
