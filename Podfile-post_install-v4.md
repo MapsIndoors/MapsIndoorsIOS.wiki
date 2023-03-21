@@ -4,7 +4,7 @@
 
     post_install do |pi|
       remove_static_framework_duplicate_linkage({
-                                                'MapsIndoors' => ['GoogleMaps']
+                                                'MapsIndoorsGoogleMaps' => ['GoogleMaps']
                                                 })
     end
 
