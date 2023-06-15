@@ -5,7 +5,7 @@ PODS_TARGET_SUPPORT_FILES_DIR = File.join(PODS_DIR, 'Target Support Files')
 
 post_install do |pi|
   remove_static_framework_duplicate_linkage({
-                                            'MapsIndoors' => ['GoogleMaps', 'JSONModel', 'MQTTClient', 'SSZipArchive']
+                                            'MapsIndoors' => ['GoogleMaps']
                                             })
 end
 
