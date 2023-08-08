@@ -1,1 +1,1 @@
-where is the script ?
+The MapsIndoors iOS SDK v4 `post_install` scripts [have moved here](https://github.com/MapsPeople/MapsIndoors-SDK-iOS/wiki)
